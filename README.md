@@ -4,8 +4,7 @@
 
 Plataforma web de apoio pedagógico para criação e gestão de avaliações e coleções de flashcards com geração automática de conteúdo via inteligência artificial (LLM).
 
-- **Status:** Em andamento — Mês 4 de 6
-- **Fase atual:** Fase 1 — AB1
+- **Status:** Finalizada
 - **Versão do documento:** 2.0 · 2026
 
 ---
