@@ -1,4 +1,4 @@
-# Ilumina — Documentação Técnica de Projeto
+# Ilumina
 
 <img src='https://raw.githubusercontent.com/VictorBrasileiroo/projeto_ilumina_p3/refs/heads/develop/frontend/src/imports/banner.png'></img>
 
